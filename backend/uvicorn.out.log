@@ -1,0 +1,5 @@
+INFO:     127.0.0.1:49704 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49713 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53666 - "POST /auth/register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53666 - "POST /auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60826 - "GET /health HTTP/1.1" 200 OK
